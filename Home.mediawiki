@@ -1,0 +1,10 @@
+Pipeline operations by modules:
+
+# [bcode.py]: Python code to bytecode (CPython functions)
+## Fixing minor bytecode issues
+## Turn into BCode
+# [bcode_cfg.py]: Generate CFG of BCode
+## Find stack depth at each point
+## Build basic block CFG
+# [tac.py]: Translate basic block CFG into equivalent Three Address Code (TAC)
+# [tac_analysis.py]: Data flow analysis of TAC CFG
